@@ -1,0 +1,238 @@
+/* Site Analytics Dashboard - Admin Styles */
+
+/* Dashboard Filters */
+.sad-dashboard-filters {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.sad-dashboard-filters label {
+    margin: 0 10px 0 20px;
+    font-weight: 600;
+}
+
+.sad-dashboard-filters label:first-child {
+    margin-left: 0;
+}
+
+.sad-dashboard-filters select {
+    margin-right: 10px;
+}
+
+/* Summary Cards */
+.sad-summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.sad-card {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    text-align: center;
+}
+
+.sad-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #50575e;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sad-card-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2271b1;
+}
+
+/* Charts */
+.sad-charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.sad-chart-container {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.sad-chart-container h3 {
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sad-chart-container canvas {
+    max-height: 300px;
+}
+
+/* Sites Overview */
+.sad-sites-overview {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.sad-sites-overview h3 {
+    margin: 0 0 15px 0;
+}
+
+/* Status Badges */
+.sad-status-active {
+    display: inline-block;
+    padding: 3px 8px;
+    background: #00a32a;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.sad-status-inactive {
+    display: inline-block;
+    padding: 3px 8px;
+    background: #dba617;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Settings Page */
+.sad-settings-section {
+    max-width: 900px;
+}
+
+.sad-settings-section .card {
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.sad-settings-section .card h3 {
+    margin-top: 0;
+}
+
+.sad-settings-section ol {
+    padding-left: 20px;
+}
+
+.sad-settings-section ol li {
+    margin-bottom: 8px;
+}
+
+/* Setup Status Table */
+.sad-setup-status table {
+    margin: 15px 0;
+}
+
+.sad-setup-status td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.sad-setup-status td:first-child {
+    width: 40%;
+}
+
+/* Notice boxes */
+.notice.inline {
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+
+/* Code blocks */
+code {
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+}
+
+/* Details/Summary styling */
+details {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+details summary {
+    outline: none;
+    user-select: none;
+}
+
+details[open] summary {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+details h4 {
+    margin: 20px 0 10px 0;
+    color: #d63638;
+}
+
+details h4:first-of-type {
+    margin-top: 10px;
+}
+
+/* Loading Spinner */
+.sad-loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: #2271b1;
+    animation: sad-spin 1s ease-in-out infinite;
+}
+
+@keyframes sad-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .sad-summary-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .sad-charts {
+        grid-template-columns: 1fr;
+    }
+    
+    .sad-dashboard-filters label {
+        display: block;
+        margin: 10px 0 5px 0;
+    }
+    
+    .sad-dashboard-filters select {
+        display: block;
+        width: 100%;
+        margin: 0 0 10px 0;
+    }
+}
+
+/* Tab Navigation */
+.nav-tab-wrapper {
+    margin: 20px 0;
+}
+
+.tab-content {
+    margin-top: 20px;
+}

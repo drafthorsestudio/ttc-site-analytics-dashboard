@@ -1,0 +1,12 @@
+{
+    "name": "site-analytics-dashboard/wordpress-plugin",
+    "description": "WordPress plugin for centralized site analytics monitoring",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": ">=7.4",
+        "google/apiclient": "^2.15"
+    },
+    "autoload": {
+        "classmap": ["includes/", "admin/"]
+    }
+}
