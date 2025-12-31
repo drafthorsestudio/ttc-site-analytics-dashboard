@@ -16,23 +16,23 @@
         loadAnalytics();
         
         // Apply filters button
-        $('#sad-apply-filters').on('click', function() {
+        $('#ttc-apply-filters').on('click', function() {
             loadAnalytics();
         });
         
         // Fetch now button
-        $('#sad-fetch-now').on('click', function() {
+        $('#ttc-fetch-now').on('click', function() {
             const $btn = $(this);
             const originalText = $btn.text();
             
             $btn.prop('disabled', true).text('Fetching...');
             
             $.ajax({
-                url: sadAjax.ajaxurl,
+                url: ttcAjax.ajaxurl,
                 type: 'POST',
                 data: {
-                    action: 'sad_fetch_now',
-                    nonce: sadAjax.nonce
+                    action: 'ttc_fetch_now',
+                    nonce: ttcAjax.nonce
                 },
                 success: function(response) {
                     if (response.success) {
@@ -56,15 +56,15 @@
      * Load analytics data via AJAX
      */
     function loadAnalytics() {
-        const siteId = $('#sad-site-filter').val();
-        const days = $('#sad-date-range').val();
+        const siteId = $('#ttc-site-filter').val();
+        const days = $('#ttc-date-range').val();
         
         $.ajax({
-            url: sadAjax.ajaxurl,
+            url: ttcAjax.ajaxurl,
             type: 'POST',
             data: {
-                action: 'sad_get_analytics',
-                nonce: sadAjax.nonce,
+                action: 'ttc_get_analytics',
+                nonce: ttcAjax.nonce,
                 site_id: siteId,
                 days: days
             },
@@ -195,7 +195,7 @@
      */
     $(document).ready(function() {
         // Only initialize if we're on the dashboard page
-        if ($('#sad-site-filter').length) {
+        if ($('#ttc-site-filter').length) {
             initDashboard();
         }
     });
